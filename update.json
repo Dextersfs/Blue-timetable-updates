@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "app": "Blue课表",
+  "generatedAt": "2026-12-14T11:37:17.372Z",
+  "channels": {
+    "coop": null,
+    "mainline": {
+      "edition": "mainline",
+      "appName": "Blue课表",
+      "packageName": "com.milkfrog.timetable",
+      "versionName": "1.8.8.9",
+      "versionCode": 34,
+      "sizeBytes": 26565419,
+      "sha256": "1b00f3096101692133cdc0bf886f3ecdc57b1b428eddde680f6ebf1d0cd20a52",
+      "certSha256": "C4:E1:58:00:A5:45:96:C0:D7:D9:CC:CB:05:C5:D2:5E:A0:0C:20:B8:12:0C:5C:49:0B:4B:C6:D8:CE:CC:62:02",
+      "signatureName": "主线版原签名",
+      "releaseNotes": "主线版 1.8.8.9（versionCode 34）自我进化第10代·提案#89 学期锚点漂移沙盘：改开学日期先只读预览受影响条数、发生次数增减、单双周翻转、首末课与下一节课变化，翻转大于0强制二次确认；确认后原子写入并保存旧锚点快照可一键回滚，导入设锚点也存快照，取消不写库。",
+      "apkUrl": "",
+      "apkHosting": "pending",
+      "minSupportedVersionCode": 0,
+      "forceUpdate": false,
+      "buildId": 15,
+      "generation": null,
+      "publishedAt": "2026-12-13T10:47:52.720Z"
+    }
+  },
+  "channelNotes": {
+    "coop": "合作版最新包未达新门禁·不得推荐安装,未达可推送标准,不进清单:提案#77双评审未达新阈值(主评审62/68、红队52/55、结论conditional);提案#77虚拟空间严格证据缺:全量测试未全过或没报数字(—/—)、模糊/属性用例0<100、变异注入0<5、没报偶发失败数、缺可复现说明(命令/种子/夹具)、缺变异/故障注入通过证据、缺可复现通过证据、实验对应预注册哈希与当前锁定不一致,旧结果仅作历史",
+    "mainline": ""
+  },
+  "updatePolicy": {
+    "autoCheckIntervalDays": 15,
+    "manualCheck": true,
+    "note": "软件每半个月自动检查一次更新源;用户也可随时在软件内手动检查。空间侧清单半月自动推送一次,用户在空间点「手动推送」可立即推送新清单。"
+  },
+  "installChecks": [
+    "packageName 必须等于本软件包名(双通道隔离,串包拒绝)",
+    "versionCode 必须严格大于已装版本(拒绝降级)",
+    "APK 的 SHA-256 必须与本清单一致",
+    "APK 签名证书指纹必须与 certSha256 及已装版本一致"
+  ]
+}
